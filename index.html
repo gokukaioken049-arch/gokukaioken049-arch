@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You 💖</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffd6e8, #ffeef8);
+      overflow-x: hidden;
+      text-align: center;
+      color: #444;
+    }
+
+    header {
+      padding: 70px 20px 40px;
+      font-size: 2.8rem;
+      color: #ff5f8f;
+      text-shadow: 1px 1px 6px rgba(0,0,0,0.2);
+      animation: fadeDown 1.5s ease;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .container {
+      max-width: 750px;
+      margin: auto;
+      background: white;
+      border-radius: 25px;
+      padding: 35px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      animation: fadeUp 2s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      color: #ff7cab;
+      margin: 25px 0 10px;
+    }
+
+    p {
+      line-height: 1.8;
+      color: #555;
+      margin: 10px 0 20px;
+    }
+
+    .reason {
+      background: #ffe4ec;
+      border-radius: 18px;
+      margin: 12px auto;
+      padding: 14px 20px;
+      width: 85%;
+      font-size: 1rem;
+      transition: 0.3s;
+      cursor: pointer;
+    }
+
+    .reason:hover {
+      transform: scale(1.05);
+      background: #ffd1dc;
+    }
+
+    .hidden-message {
+      display: none;
+      font-size: 1.2rem;
+      color: #ff4e89;
+      margin-top: 20px;
+      animation: fadeIn 1s ease;
+    }
+
+    button {
+      background: #ff7fab;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+      margin-top: 25px;
+    }
+
+    button:hover {
+      background: #ff4e89;
+      transform: scale(1.05);
+    }
+
+    .photo-section {
+      margin-top: 45px;
+    }
+
+    .photo-section img {
+      width: 85%;
+      border-radius: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    .secret {
+      color: #ff7fab;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-block;
+      transition: 0.4s;
+    }
+
+    .secret:hover::after {
+      content: " 💘 You're my favorite human 💘";
+      display: block;
+      color: #ff4e89;
+      font-weight: 500;
+      margin-top: 6px;
+      animation: fadeIn 1s ease;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #999;
+      padding-bottom: 40px;
+    }
+
+    /* Floating hearts */
+    .heart {
+      position: fixed;
+      bottom: 0;
+      color: #ff7cab;
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.8;
+      z-index: 0;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(-800px) rotate(360deg); opacity: 0; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    For <span style="color:#ff9ebb;">Reya Faustina</span> 💕
+  </header>
+
+  <div class="container">
+    <h2>Hi Reya Baby 🌸</h2>
+    <p>
+      I know we had a bad fight… but I couldn’t just sit and do nothing.  
+      So, I made this page for you, because even when you’re away, you’re all I can think about. 💭
+    </p>
+
+    <h2>Reasons Why You Should Forgive Me 😅</h2>
+    <div class="reason">1️⃣ Because I made this whole website.</div>
+    <div class="reason">2️⃣ Because you make everything feel lighter — even my dumb mistakes.</div>
+    <div class="reason">3️⃣ Because I promise to listen more and love louder 💞</div>
+    <div class="reason">4️⃣ Because your smile could end wars — starting with ours 😌</div>
+
+    <button onclick="showMessage()">Click to Forgive Me ❤️</button>
+    <div class="hidden-message" id="message">
+      Yay! I knew it 😌 You’re my favorite person in every universe 💫
+    </div>
+
+    <div class="photo-section">
+      <h2>Our Moments 📸</h2>
+      <p>These make me smile every single time.</p>
+      
+      <img src="memory1.jpg">
+      <img src="memory2.jpg">
+    </div>
+
+    <div class="photo-section">
+  <h2>Our Little Memory 🎥</h2>
+  <p>This video always makes my heart warm 💕</p>
+  <video width="85%" autoplay loop muted playsinline style="border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.15); margin-top: 10px;">
+    <source src="us.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</div>
+
+
+    <h2 style="margin-top: 50px;">P.S.</h2>
+    <p>Hover here 👉 <span class="secret">[Hover me]</span></p>
+  </div>
+
+  <footer>
+    Made with 💖 by Your Husband <br>
+    Because no one else could ever be you 🌷
+  </footer>
+
+  
+<audio id="bgMusic" loop>
+  <source src="river.mp3" type="audio/mp3">
+</audio>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    document.body.addEventListener('click', () => {
+      const audio = document.getElementById('bgMusic');
+      audio.play();
+    }, { once: true }); // triggers only on first click
+  });
+</script>
+
+
+
+  <script>
+    // Floating hearts animation
+    const body = document.querySelector('body');
+    setInterval(() => {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+      heart.innerHTML = '💗';
+      body.appendChild(heart);
+      setTimeout(() => {
+        heart.remove();
+      }, 6000);
+    }, 400);
+
+    // Forgive button action + confetti
+    function showMessage() {
+      const msg = document.getElementById('message');
+      msg.style.display = 'block';
+      confettiBurst();
+    }
+
+    // Simple confetti burst
+    function confettiBurst() {
+      for (let i = 0; i < 30; i++) {
+        const conf = document.createElement('div');
+        conf.innerHTML = '🎊';
+        conf.style.position = 'fixed';
+        conf.style.left = Math.random() * 100 + 'vw';
+        conf.style.top = '0px';
+        conf.style.fontSize = '20px';
+        conf.style.animation = 'fall 3s linear forwards';
+        conf.style.zIndex = 1000;
+        document.body.appendChild(conf);
+        setTimeout(() => conf.remove(), 3000);
+      }
+    }
+
+    const style = document.createElement('style');
+    style.innerHTML = `
+      @keyframes fall {
+        to { transform: translateY(800px) rotate(360deg); opacity: 0; }
+      }
+    `;
+    document.head.appendChild(style);
+  </script>
+</body>
+</html>
